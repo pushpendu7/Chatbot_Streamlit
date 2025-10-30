@@ -1,0 +1,14 @@
+ollama
+streamlit
+chromadb
+langchain-ollama
+langchain-community
+pypdf
+docx2txt
+beautifulsoup4
+langchain-chroma
+scikit-learn
+joblib
+unstructured 
+openpyxl
+python-pptx

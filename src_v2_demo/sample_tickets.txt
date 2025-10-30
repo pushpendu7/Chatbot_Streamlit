@@ -1,0 +1,11 @@
+Ticket_Number,Issue_Category,Description,Created_Date,Resolution,Resolution Date
+TICKET_0001,Platform Support,Network connectivity Issue while connecting to AWS,12-Apr-24,Checked with firewall team (firewallsupport@xyz.com), opening of port, firewall issue.,17-Apr-24
+TICKET_0002,Platform Support,Intermittent connection issue while running processes in Oracle server,3-May-24,User limit extended and patches applied in oracle server to solve the issue,5-May-24
+TICKET_0003,Application Support,Spark application failing due to out of memory issue,3-May-24,Tuning of process was done, along with allocation of additional compute resources to kubernetes/databricks.,10-May-24
+TICKET_0004,Application Support,Missing entities in PII column in employee table,4-May-24,Cross checked with source tables, it was observed the source table load was lagging by 3 days, which was fixed and the data pipeline was rerun to fix the issue.,11-May-24
+TICKET_0005,Access,Getting access denied issue in selecting specific columns in employee table,5-May-24,Since the requested columns are PII and have access restriction, Implementation of RBAC protocol to the user solved the issue.,14-May-24
+TICKET_0006,Data Issue,West region's Finance tableau report not reflecting the current fiscal month's data,6-May-24,Upstream team re-ran the data pipeline to load the latest fiscal month's data, which mitigated the problem.,13-May-24
+TICKET_0007,Access,Access denied issue while trying to access AWS S3 path,7-May-24,This was fixed by admin (awsadmin@xyz.com) team by adding the user to the appropriate SG / IAM role.,14-May-24
+TICKET_0008,Platform Support,Facing issue while accessing EC2 instance in the system,8-May-24,Follow the steps provided in the wiki link: 'https://setup-ec2.xyz.wiki.com',15-May-24
+TICKET_0009,Data Issue,Same customer having multiple address in customer table,9-May-24,This was a Source system issue. The upstream team re-loaded the data which fixed the data issue.,17-May-24
+TICKET_0010,Application Support,SLA process to generate critical audit report is running longer from the past week,10-May-24,Platform team made modification in the queue and prioritization of the service user to improve runtime.,17-May-24

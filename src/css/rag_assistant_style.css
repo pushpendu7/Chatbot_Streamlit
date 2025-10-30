@@ -1,0 +1,23 @@
+/* User Message */
+.st-emotion-cache-janbn0 {
+    width: fit-content;
+    max-width: 90%;
+    align-self: flex-end;
+    flex-direction: row-reverse;
+    text-align: right;
+    border-radius: 0.5rem 0.5rem 0 0.5rem;
+    transition: all 1s ease;
+}
+
+/* AI Response */
+.st-emotion-cache-4oy321 {
+    width: 90%;
+    align-self: flex-start;
+    text-align: left;
+    gap: 0.5rem;
+    padding: 1rem;
+    /* border-radius: 0.5rem 0.5rem 0.5rem 0;
+    background-color: rgb(84 108 122 / 50%); */
+    transition: all 1s ease;
+}
+
